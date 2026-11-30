@@ -18,10 +18,8 @@
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K40, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г., зеленый</description>
       <images>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008578/0/full.webp?v=5b23e464c7bf</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008578/1/full.webp?v=00fbb334048a</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008578/2/full.webp?v=83e784e4e5d0</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008578/4/full.webp?v=c0710fe253b3</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008578/0/full.webp?v=21b1f717739f</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008578/1/full.webp?v=adf286574448</image>
       </images>
     </car>
     <car>
@@ -41,11 +39,8 @@
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K40, Комфорт, 2.0T 4WD AT (200 л.с.), 2026 г., белый</description>
       <images>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008719/0/full.webp?v=a2df09b5977f</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008719/1/full.webp?v=f84604943135</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008719/2/full.webp?v=0281fdf92525</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008719/3/full.webp?v=eb0d887036a1</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008719/4/full.webp?v=4cc1107d6166</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008719/0/full.webp?v=bb0be79c73e2</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3008719/1/full.webp?v=bb4775c792fc</image>
       </images>
     </car>
     <car>
@@ -65,10 +60,113 @@
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K40, Стандарт, 1.5T DCT (147 л.с.), 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/0/full.webp?v=7a07d2a0c0e2</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/1/full.webp?v=eb4c0da5e58b</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/2/full.webp?v=5bcf4b4fc748</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/4/full.webp?v=2801c107d6d6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/0/full.webp?v=dc2230482ad3</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/1/full.webp?v=50806994ca10</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVDUA22T3007039</unique_id>
+      <url>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-exclusive-blue-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K50</folder_id>
+      <year>2026</year>
+      <vin>ECPVDUA22T3007039</vin>
+      <price>4820310</price>
+      <sale_price>3895310</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>925000</max_benefit>
+      <color>синий</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K50, Эксклюзив, 2.0T 4WD AT (200 л.с.), 2026 г., синий</description>
+      <images>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007039/0/full.webp?v=881cc2b3e1ce</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007039/1/full.webp?v=c667924ec6d2</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVDUA22T3007162</unique_id>
+      <url>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-premium-silver-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K50</folder_id>
+      <year>2026</year>
+      <vin>ECPVDUA22T3007162</vin>
+      <price>4671810</price>
+      <sale_price>3746810</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>925000</max_benefit>
+      <color>серебряный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г., серебряный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007162/0/full.webp?v=91cf30ce64c6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007162/1/full.webp?v=e544c143591b</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVDUA22T3007880</unique_id>
+      <url>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-comfort-gray-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K50</folder_id>
+      <year>2026</year>
+      <vin>ECPVDUA22T3007880</vin>
+      <price>4374810</price>
+      <sale_price>3449810</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>925000</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K50, Комфорт, 2.0T 4WD AT (200 л.с.), 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007880/0/full.webp?v=2124b524191c</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007880/1/full.webp?v=edb547d2d104</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVDUA22T3007994</unique_id>
+      <url>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-comfort-silver-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K50</folder_id>
+      <year>2026</year>
+      <vin>ECPVDUA22T3007994</vin>
+      <price>4374810</price>
+      <sale_price>3449810</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>925000</max_benefit>
+      <color>серебряный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K50, Комфорт, 2.0T 4WD AT (200 л.с.), 2026 г., серебряный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007994/0/full.webp?v=91cf30ce64c6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007994/1/full.webp?v=e544c143591b</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVDUA22T3008072</unique_id>
+      <url>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-comfort-white-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K50</folder_id>
+      <year>2026</year>
+      <vin>ECPVDUA22T3008072</vin>
+      <price>4374810</price>
+      <sale_price>3449810</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>925000</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K50, Комфорт, 2.0T 4WD AT (200 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3008072/0/full.webp?v=7a9b589728eb</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3008072/1/full.webp?v=ce7f64699a03</image>
       </images>
     </car>
     <car>
@@ -84,7 +182,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>белый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., белый</description>
       <images>
@@ -261,7 +359,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., серый</description>
       <images>
@@ -272,7 +370,7 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/2/full.webp?v=61663d32b94a</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/3/full.webp?v=18adf8732419</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/6/full.webp?v=6a86fd8df085</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/7/full.webp?v=dd0022944e0a</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/7/full.webp?v=9cfae2ea8f04</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/8/full.webp?v=8f483c5e5e42</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/9/full.webp?v=c8f6b70066a8</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/10/full.webp?v=dfca52337add</image>
@@ -280,7 +378,7 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/12/full.webp?v=e717b8d71e10</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/13/full.webp?v=f19c7e981df8</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/14/full.webp?v=46874f8e775c</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/15/full.webp?v=953a86e191fe</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/15/full.webp?v=7f95340d0478</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/16/full.webp?v=ca9949c37976</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/17/full.webp?v=814e62165826</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4002220/18/full.webp?v=44404cfe97f7</image>
@@ -320,7 +418,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>белый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., белый</description>
       <images>
@@ -331,7 +429,7 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/4/full.webp?v=8930836f2185</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/5/full.webp?v=b4b7283a5d0a</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/6/full.webp?v=3439e8f1d3c1</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/7/full.webp?v=dd0022944e0a</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/7/full.webp?v=9cfae2ea8f04</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/8/full.webp?v=3abd58f6d430</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/9/full.webp?v=a7bbf3f865ea</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/10/full.webp?v=c12b3ec24268</image>
@@ -354,7 +452,7 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/27/full.webp?v=c781b09dd3a5</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/28/full.webp?v=b3e287548303</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/29/full.webp?v=d99ce36be80e</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/30/full.webp?v=2cb304b5cc62</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/30/full.webp?v=427cff96590e</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/31/full.webp?v=056ab9af8614</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/32/full.webp?v=9476ebda8156</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4003310/33/full.webp?v=5cf83f067389</image>
@@ -438,7 +536,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>зеленый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Эксклюзив, 2.0T 4WD AT (238 л.с.), 2026 г., зеленый</description>
       <images>
@@ -556,7 +654,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Комфорт, 2.0T 4WD AT (238 л.с.), 2026 г., серый</description>
       <images>
@@ -606,7 +704,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Комфорт, 2.0T 4WD AT (238 л.с.), 2026 г., серый</description>
       <images>
@@ -656,7 +754,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серебряный</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., серебряный</description>
       <images>
@@ -715,7 +813,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серебряный</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., серебряный</description>
       <images>
@@ -774,7 +872,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., серый</description>
       <images>
@@ -782,12 +880,10 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/2/full.webp?v=2477b0bebec1</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/3/full.webp?v=54657e1fa6c2</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/4/full.webp?v=27409ffba3df</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/5/full.webp?v=15fb68bf91c1</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/5/full.webp?v=b4b7283a5d0a</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/6/full.webp?v=377a27ed9ff3</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/7/full.webp?v=dd0022944e0a</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/8/full.webp?v=939fccc1522c</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/7/full.webp?v=9cfae2ea8f04</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/9/full.webp?v=56fba9b7ebe9</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/10/full.webp?v=d7eaf51b631e</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/11/full.webp?v=4482b4b14857</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/12/full.webp?v=e717b8d71e10</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005571/13/full.webp?v=88a7be6a89ba</image>
@@ -832,7 +928,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., серый</description>
       <images>
@@ -849,13 +945,10 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/10/full.webp?v=3732f7878b17</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/11/full.webp?v=fac5582841ba</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/12/full.webp?v=4c5f44a6aa48</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/13/full.webp?v=15fb68bf91c1</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/13/full.webp?v=b4b7283a5d0a</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/14/full.webp?v=d7eaf51b631e</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/15/full.webp?v=c8182b1cd4b3</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/16/full.webp?v=be0cc15c0892</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/17/full.webp?v=1a432d9b5ce7</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/15/full.webp?v=e717b8d71e10</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/18/full.webp?v=939fccc1522c</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/19/full.webp?v=dd0022944e0a</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/20/full.webp?v=76dfde3916c8</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/21/full.webp?v=7f95340d0478</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005702/22/full.webp?v=ca9949c37976</image>
@@ -891,7 +984,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>белый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., белый</description>
       <images>
@@ -910,7 +1003,7 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005888/12/full.webp?v=2b8309731c25</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005888/13/full.webp?v=b4b7283a5d0a</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005888/14/full.webp?v=c12b3ec24268</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005888/15/full.webp?v=c8182b1cd4b3</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005888/15/full.webp?v=e717b8d71e10</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005888/16/full.webp?v=4482b4b14857</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005888/17/full.webp?v=a7bbf3f865ea</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4005888/18/full.webp?v=f81efb146902</image>
@@ -1009,7 +1102,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серебряный</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Комфорт, 2.0T 4WD AT (238 л.с.), 2026 г., серебряный</description>
       <images>
@@ -1118,7 +1211,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., серый</description>
       <images>
@@ -1471,7 +1564,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серебряный</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., серебряный</description>
       <images>
@@ -1480,7 +1573,7 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006336/2/full.webp?v=76c45f3b8dae</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006336/3/full.webp?v=3b7115faeec9</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006336/4/full.webp?v=8b5b87512b47</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006336/5/full.webp?v=15fb68bf91c1</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006336/5/full.webp?v=b4b7283a5d0a</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006336/6/full.webp?v=3c67310eb462</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006336/7/full.webp?v=9cfae2ea8f04</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006336/8/full.webp?v=761229d48414</image>
@@ -1530,7 +1623,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серебряный</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., серебряный</description>
       <images>
@@ -1589,7 +1682,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>черный</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., черный</description>
       <images>
@@ -1707,7 +1800,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>белый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., белый</description>
       <images>
@@ -1858,6 +1951,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006635/26/full.webp?v=874da66997f9</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006635/27/full.webp?v=c781b09dd3a5</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006635/28/full.webp?v=e5ad9b09cbd4</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006635/29/full.webp?v=68c443a75fb0</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006635/30/full.webp?v=8ecf95957161</image>
       </images>
     </car>
     <car>
@@ -1909,6 +2004,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006644/29/full.webp?v=68c443a75fb0</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006644/30/full.webp?v=8ecf95957161</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006644/31/full.webp?v=0d2e55483e10</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006644/32/full.webp?v=52edfb41ada1</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006644/33/full.webp?v=3aa3c840630c</image>
       </images>
     </car>
   </cars>
