@@ -50,6 +50,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>ECPVCUA22T3010163</id>
+    <link>https://sale.volga-ton-auto.ru/cars/volga-k40-20t-4wd-at-200-hp-premium-white-2026/</link>
+    <brand>Volga</brand>
+    <model>K40</model>
+    <year>2026</year>
+    <title>Volga K40 Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3010163/0/full.webp?v=a2df09b5977f</image_link>
+    <price>3919410 RUB</price>
+    <sale_price>3394410 RUB</sale_price>
+    <min_price>3394410 RUB</min_price>
+    <max_price>3919410 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K40, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVCUA22T3010163</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>ECPVCUF32T1008530</id>
     <link>https://sale.volga-ton-auto.ru/cars/volga-k40-15t-dct-147-hp-standart-black-2026/</link>
     <brand>Volga</brand>
@@ -70,6 +94,54 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>ECPVCUF32T1008530</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVCUF32T1010160</id>
+    <link>https://sale.volga-ton-auto.ru/cars/volga-k40-15t-dct-147-hp-standart-white-2026/</link>
+    <brand>Volga</brand>
+    <model>K40</model>
+    <year>2026</year>
+    <title>Volga K40 Стандарт 2026</title>
+    <image_link>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/0/full.webp?v=a2df09b5977f</image_link>
+    <price>2879910 RUB</price>
+    <sale_price>2354910 RUB</sale_price>
+    <min_price>2354910 RUB</min_price>
+    <max_price>2879910 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K40, Стандарт, 1.5T DCT (147 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVCUF32T1010160</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVCUF32T1010267</id>
+    <link>https://sale.volga-ton-auto.ru/cars/volga-k40-15t-dct-147-hp-standart-white-2026/</link>
+    <brand>Volga</brand>
+    <model>K40</model>
+    <year>2026</year>
+    <title>Volga K40 Стандарт 2026</title>
+    <image_link>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/0/full.webp?v=a2df09b5977f</image_link>
+    <price>2879910 RUB</price>
+    <sale_price>2354910 RUB</sale_price>
+    <min_price>2354910 RUB</min_price>
+    <max_price>2879910 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K40, Стандарт, 1.5T DCT (147 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVCUF32T1010267</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -190,6 +262,198 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>ECPVDUA22T3008072</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVDUA22T3009041</id>
+    <link>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-premium-silver-2026/</link>
+    <brand>Volga</brand>
+    <model>K50</model>
+    <year>2026</year>
+    <title>Volga K50 Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009041/0/full.webp?v=91cf30ce64c6</image_link>
+    <price>4671810 RUB</price>
+    <sale_price>3746810 RUB</sale_price>
+    <min_price>3746810 RUB</min_price>
+    <max_price>4671810 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Серебряный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVDUA22T3009041</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVDUA22T3009353</id>
+    <link>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-premium-silver-2026/</link>
+    <brand>Volga</brand>
+    <model>K50</model>
+    <year>2026</year>
+    <title>Volga K50 Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009353/0/full.webp?v=91cf30ce64c6</image_link>
+    <price>4671810 RUB</price>
+    <sale_price>3746810 RUB</sale_price>
+    <min_price>3746810 RUB</min_price>
+    <max_price>4671810 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Серебряный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVDUA22T3009353</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVDUA22T3009574</id>
+    <link>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-premium-black-2026/</link>
+    <brand>Volga</brand>
+    <model>K50</model>
+    <year>2026</year>
+    <title>Volga K50 Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009574/0/full.webp?v=8727642d14e2</image_link>
+    <price>4671810 RUB</price>
+    <sale_price>3746810 RUB</sale_price>
+    <min_price>3746810 RUB</min_price>
+    <max_price>4671810 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Чёрный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVDUA22T3009574</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVDUA22T3009653</id>
+    <link>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-comfort-black-2026/</link>
+    <brand>Volga</brand>
+    <model>K50</model>
+    <year>2026</year>
+    <title>Volga K50 Комфорт 2026</title>
+    <image_link>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009653/0/full.webp?v=62637f958707</image_link>
+    <price>4374810 RUB</price>
+    <sale_price>3449810 RUB</sale_price>
+    <min_price>3449810 RUB</min_price>
+    <max_price>4374810 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K50, Комфорт, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Чёрный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVDUA22T3009653</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVDUA22T3009906</id>
+    <link>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-premium-white-2026/</link>
+    <brand>Volga</brand>
+    <model>K50</model>
+    <year>2026</year>
+    <title>Volga K50 Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009906/0/full.webp?v=7a9b589728eb</image_link>
+    <price>4671810 RUB</price>
+    <sale_price>3746810 RUB</sale_price>
+    <min_price>3746810 RUB</min_price>
+    <max_price>4671810 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVDUA22T3009906</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVDUA22T3009991</id>
+    <link>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-premium-white-2026/</link>
+    <brand>Volga</brand>
+    <model>K50</model>
+    <year>2026</year>
+    <title>Volga K50 Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009991/0/full.webp?v=7a9b589728eb</image_link>
+    <price>4671810 RUB</price>
+    <sale_price>3746810 RUB</sale_price>
+    <min_price>3746810 RUB</min_price>
+    <max_price>4671810 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVDUA22T3009991</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVDUA22T3010008</id>
+    <link>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-premium-gray-2026/</link>
+    <brand>Volga</brand>
+    <model>K50</model>
+    <year>2026</year>
+    <title>Volga K50 Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010008/0/full.webp?v=2124b524191c</image_link>
+    <price>4671810 RUB</price>
+    <sale_price>3746810 RUB</sale_price>
+    <min_price>3746810 RUB</min_price>
+    <max_price>4671810 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVDUA22T3010008</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVDUA22T3010140</id>
+    <link>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-premium-silver-2026/</link>
+    <brand>Volga</brand>
+    <model>K50</model>
+    <year>2026</year>
+    <title>Volga K50 Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010140/0/full.webp?v=91cf30ce64c6</image_link>
+    <price>4671810 RUB</price>
+    <sale_price>3746810 RUB</sale_price>
+    <min_price>3746810 RUB</min_price>
+    <max_price>4671810 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Серебряный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVDUA22T3010140</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
