@@ -151,7 +151,30 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3010163/22/full.webp?v=89bc10e3e0e2</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3010163/23/full.webp?v=6205e9a85ba9</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3010163/24/full.webp?v=0e7c2ca8ea89</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3010163/25/full.webp?v=3baee8a1c26a</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3010163/26/full.webp?v=9c3f33acd07a</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3010163/27/full.webp?v=33943fc1d7e5</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVCUA22T3010797</unique_id>
+      <url>https://sale.volga-ton-auto.ru/cars/volga-k40-20t-4wd-at-200-hp-comfort-green-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K40</folder_id>
+      <year>2026</year>
+      <vin>ECPVCUA22T3010797</vin>
+      <price>3622410</price>
+      <sale_price>3097410</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>525000</max_benefit>
+      <color>зеленый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K40, Комфорт, 2.0T 4WD AT (200 л.с.), 2026 г., зеленый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3010797/0/full.webp?v=21b1f717739f</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUA22T3010797/1/full.webp?v=adf286574448</image>
       </images>
     </car>
     <car>
@@ -171,41 +194,8 @@
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K40, Стандарт, 1.5T DCT (147 л.с.), 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/0/full.webp?v=dc2230482ad3</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/1/full.webp?v=50806994ca10</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/2/full.webp?v=01049abb5fb6</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/3/full.webp?v=de9ff8816f83</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/4/full.webp?v=feb3280215f3</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/5/full.webp?v=866ebbef9edc</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/6/full.webp?v=89c5fbd3255a</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/7/full.webp?v=516582db8bbd</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/8/full.webp?v=ba687bf82dfe</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/9/full.webp?v=eb54751fdd5e</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/10/full.webp?v=004a72fea40f</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/11/full.webp?v=9ca02c807a27</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/12/full.webp?v=3e9849941e5e</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/13/full.webp?v=a54db4e45c83</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/14/full.webp?v=5ecd02f1d40b</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/15/full.webp?v=871ed3cbd480</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/16/full.webp?v=274b8d8e1811</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/17/full.webp?v=5c88a22abf7f</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/18/full.webp?v=49ca2a66ca9f</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/19/full.webp?v=d2b199279b27</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/20/full.webp?v=da45296fb91a</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/21/full.webp?v=67de1198117f</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/22/full.webp?v=1ead0600439d</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/23/full.webp?v=6205e9a85ba9</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/24/full.webp?v=263de53eebfd</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/25/full.webp?v=d0495e059bb6</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/26/full.webp?v=9c3f33acd07a</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/27/full.webp?v=33943fc1d7e5</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/28/full.webp?v=26b858072ae8</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/29/full.webp?v=064cfdcc40e5</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/30/full.webp?v=cd1df0b84e65</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/31/full.webp?v=0f0a653b8c74</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/32/full.webp?v=0828126e4edb</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/33/full.webp?v=e599d8de0eb1</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/34/full.webp?v=c636d11e1ecd</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/0/full.webp?v=d95228ee5213</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1008530/1/full.webp?v=9263c0d417fc</image>
       </images>
     </car>
     <car>
@@ -225,32 +215,8 @@
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K40, Стандарт, 1.5T DCT (147 л.с.), 2026 г., белый</description>
       <images>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/0/full.webp?v=bb0be79c73e2</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/1/full.webp?v=bb4775c792fc</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/2/full.webp?v=ee47a94a5d7e</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/3/full.webp?v=0c3dce9c2606</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/4/full.webp?v=60bb08857c47</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/5/full.webp?v=d9137905ec03</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/6/full.webp?v=89c5fbd3255a</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/7/full.webp?v=516582db8bbd</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/8/full.webp?v=ba687bf82dfe</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/9/full.webp?v=eb54751fdd5e</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/10/full.webp?v=004a72fea40f</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/11/full.webp?v=9ca02c807a27</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/12/full.webp?v=3e9849941e5e</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/13/full.webp?v=62d081d4dc48</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/14/full.webp?v=d0ed7bab02c5</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/15/full.webp?v=871ed3cbd480</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/16/full.webp?v=3fd7aa5dd167</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/17/full.webp?v=5c88a22abf7f</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/18/full.webp?v=5df99bcb666f</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/19/full.webp?v=d2b199279b27</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/20/full.webp?v=da45296fb91a</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/21/full.webp?v=2fae50423676</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/22/full.webp?v=89bc10e3e0e2</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/23/full.webp?v=6205e9a85ba9</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/24/full.webp?v=0e7c2ca8ea89</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/25/full.webp?v=3baee8a1c26a</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/0/full.webp?v=b6ef16fdbfd7</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010160/1/full.webp?v=5f4b3beec771</image>
       </images>
     </car>
     <car>
@@ -270,32 +236,29 @@
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K40, Стандарт, 1.5T DCT (147 л.с.), 2026 г., белый</description>
       <images>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/0/full.webp?v=bb0be79c73e2</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/1/full.webp?v=bb4775c792fc</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/2/full.webp?v=ee47a94a5d7e</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/3/full.webp?v=0c3dce9c2606</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/4/full.webp?v=60bb08857c47</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/5/full.webp?v=d9137905ec03</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/6/full.webp?v=89c5fbd3255a</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/7/full.webp?v=516582db8bbd</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/8/full.webp?v=ba687bf82dfe</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/9/full.webp?v=eb54751fdd5e</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/10/full.webp?v=004a72fea40f</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/11/full.webp?v=9ca02c807a27</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/12/full.webp?v=3e9849941e5e</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/13/full.webp?v=62d081d4dc48</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/14/full.webp?v=d0ed7bab02c5</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/15/full.webp?v=871ed3cbd480</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/16/full.webp?v=3fd7aa5dd167</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/17/full.webp?v=5c88a22abf7f</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/18/full.webp?v=5df99bcb666f</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/19/full.webp?v=d2b199279b27</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/20/full.webp?v=da45296fb91a</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/21/full.webp?v=2fae50423676</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/22/full.webp?v=89bc10e3e0e2</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/23/full.webp?v=6205e9a85ba9</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/24/full.webp?v=0e7c2ca8ea89</image>
-        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/25/full.webp?v=3baee8a1c26a</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/0/full.webp?v=b6ef16fdbfd7</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010267/1/full.webp?v=5f4b3beec771</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVCUF32T1010489</unique_id>
+      <url>https://sale.volga-ton-auto.ru/cars/volga-k40-15t-dct-147-hp-standart-silver-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K40</folder_id>
+      <year>2026</year>
+      <vin>ECPVCUF32T1010489</vin>
+      <price>2879910</price>
+      <sale_price>2354910</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>525000</max_benefit>
+      <color>серебряный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K40, Стандарт, 1.5T DCT (147 л.с.), 2026 г., серебряный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010489/0/full.webp?v=a70be4f84b11</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVCUF32T1010489/1/full.webp?v=e4ec60aaf472</image>
       </images>
     </car>
     <car>
@@ -341,6 +304,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007039/23/full.webp?v=1f73e4ba6c4c</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007039/24/full.webp?v=c0bedbf30a6d</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007039/25/full.webp?v=e60a71faf1e6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007039/26/full.webp?v=62f37bb7a4b0</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007039/27/full.webp?v=5038ff4b6dd6</image>
       </images>
     </car>
     <car>
@@ -386,6 +351,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007162/23/full.webp?v=f8131fc8d857</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007162/24/full.webp?v=c0bedbf30a6d</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007162/25/full.webp?v=e60a71faf1e6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007162/26/full.webp?v=4a92aef5912f</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007162/27/full.webp?v=931fd7b16348</image>
       </images>
     </car>
     <car>
@@ -431,6 +398,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007880/23/full.webp?v=3de3a281770b</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007880/24/full.webp?v=7173ac85e61f</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007880/25/full.webp?v=527abb05b401</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007880/26/full.webp?v=d02114f0ffc9</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3007880/27/full.webp?v=80fa3ed9c2ec</image>
       </images>
     </car>
     <car>
@@ -501,6 +470,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3008072/3/full.webp?v=50d1e9f53abe</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3008072/4/full.webp?v=25e835dbd234</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3008072/5/full.webp?v=373656fd769f</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3008072/6/full.webp?v=0539b1d79b45</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3008072/7/full.webp?v=57e7ce29a7e7</image>
       </images>
     </car>
     <car>
@@ -546,6 +517,29 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009041/23/full.webp?v=f8131fc8d857</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009041/24/full.webp?v=c0bedbf30a6d</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009041/25/full.webp?v=e60a71faf1e6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009041/26/full.webp?v=4a92aef5912f</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009041/27/full.webp?v=931fd7b16348</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVDUA22T3009044</unique_id>
+      <url>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-premium-silver-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K50</folder_id>
+      <year>2026</year>
+      <vin>ECPVDUA22T3009044</vin>
+      <price>4671810</price>
+      <sale_price>3746810</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>925000</max_benefit>
+      <color>серебряный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г., серебряный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009044/0/full.webp?v=36bffbc7e21f</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009044/1/full.webp?v=f227f7fd6d1e</image>
       </images>
     </car>
     <car>
@@ -591,6 +585,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009353/23/full.webp?v=f8131fc8d857</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009353/24/full.webp?v=c0bedbf30a6d</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009353/25/full.webp?v=e60a71faf1e6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009353/26/full.webp?v=4a92aef5912f</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009353/27/full.webp?v=931fd7b16348</image>
       </images>
     </car>
     <car>
@@ -636,6 +632,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009574/23/full.webp?v=10b314f3ef47</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009574/24/full.webp?v=c0bedbf30a6d</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009574/25/full.webp?v=e60a71faf1e6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009574/26/full.webp?v=0dcefc7d8ad9</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009574/27/full.webp?v=8598c64332f0</image>
       </images>
     </car>
     <car>
@@ -681,6 +679,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009653/23/full.webp?v=416f8a49eff8</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009653/24/full.webp?v=62e8b3da7e4a</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009653/25/full.webp?v=39ba00e0d7f5</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009653/26/full.webp?v=f25cecc2aac4</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009653/27/full.webp?v=6415ad5e6064</image>
       </images>
     </car>
     <car>
@@ -726,6 +726,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009906/23/full.webp?v=6905bd639722</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009906/24/full.webp?v=c0bedbf30a6d</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009906/25/full.webp?v=e60a71faf1e6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009906/26/full.webp?v=8faa16cd6174</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009906/27/full.webp?v=e0537e333052</image>
       </images>
     </car>
     <car>
@@ -771,6 +773,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009991/23/full.webp?v=6905bd639722</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009991/24/full.webp?v=c0bedbf30a6d</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009991/25/full.webp?v=e60a71faf1e6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009991/26/full.webp?v=8faa16cd6174</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3009991/27/full.webp?v=e0537e333052</image>
       </images>
     </car>
     <car>
@@ -816,6 +820,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010008/23/full.webp?v=96b891c93499</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010008/24/full.webp?v=c0bedbf30a6d</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010008/25/full.webp?v=e60a71faf1e6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010008/26/full.webp?v=0073e1a07bdb</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010008/27/full.webp?v=a1e605f4edfe</image>
       </images>
     </car>
     <car>
@@ -861,6 +867,8 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010029/23/full.webp?v=96b891c93499</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010029/24/full.webp?v=c0bedbf30a6d</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010029/25/full.webp?v=e60a71faf1e6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010029/26/full.webp?v=0073e1a07bdb</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010029/27/full.webp?v=a1e605f4edfe</image>
       </images>
     </car>
     <car>
@@ -906,6 +914,50 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010140/23/full.webp?v=f8131fc8d857</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010140/24/full.webp?v=c0bedbf30a6d</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010140/25/full.webp?v=e60a71faf1e6</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010140/26/full.webp?v=4a92aef5912f</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010140/27/full.webp?v=931fd7b16348</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVDUA22T3010726</unique_id>
+      <url>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-premium-black-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K50</folder_id>
+      <year>2026</year>
+      <vin>ECPVDUA22T3010726</vin>
+      <price>4671810</price>
+      <sale_price>3746810</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>925000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010726/0/full.webp?v=7c636aa06490</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010726/1/full.webp?v=ada0fcaad953</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVDUA22T3010969</unique_id>
+      <url>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-premium-white-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K50</folder_id>
+      <year>2026</year>
+      <vin>ECPVDUA22T3010969</vin>
+      <price>4671810</price>
+      <sale_price>3746810</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>925000</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010969/0/full.webp?v=b5168f405ef1</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T3010969/1/full.webp?v=6367a551be50</image>
       </images>
     </car>
     <car>
@@ -1895,7 +1947,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>серый</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., серый</description>
       <images>
@@ -2190,7 +2242,7 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>925000</max_benefit>
       <color>черный</color>
-      <availability>В наличии</availability>
+      <availability>На заказ</availability>
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., черный</description>
       <images>
@@ -2765,6 +2817,27 @@
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006644/37/full.webp?v=b2072648e969</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006644/38/full.webp?v=088576a51618</image>
         <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T4006644/39/full.webp?v=e07de2c02b64</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVDUA22T5010915</unique_id>
+      <url>https://sale.volga-ton-auto.ru/cars/volga-k50-20t-4wd-at-200-hp-exclusive-blue-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K50</folder_id>
+      <year>2026</year>
+      <vin>ECPVDUA22T5010915</vin>
+      <price>4939110</price>
+      <sale_price>4014110</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>925000</max_benefit>
+      <color>синий</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K50, Эксклюзив, 2.0T 4WD AT (200 л.с.), 2026 г., синий</description>
+      <images>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T5010915/0/full.webp?v=29d7d9cdf94c</image>
+        <image>https://img.upspace.ru/cars/sale.volga-ton-auto.ru/new/ECPVDUA22T5010915/1/full.webp?v=2c8eba726286</image>
       </images>
     </car>
   </cars>
